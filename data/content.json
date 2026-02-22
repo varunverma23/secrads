@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "SecRads — Smarter Radiology, Connected",
+    "description": "Expert radiology second opinions. Board-certified subspecialists. Fast, trusted, independent review for patients and providers."
+  },
+  "nav": {
+    "logoMain": "Sec",
+    "logoAccent": "Rads",
+    "home": "Home",
+    "about": "About Us",
+    "why": "Why Choose Us",
+    "how": "How It Works",
+    "faqs": "FAQs",
+    "contact": "Contact Us",
+    "login": "Log In",
+    "ariaCloseMenu": "Close menu",
+    "ariaOpenMenu": "Open menu"
+  },
+  "hero": {
+    "badge": "Expert Radiology Second Opinions — Fast",
+    "title": "Radiology Reads. <em>Smarter.</em> Faster. Trusted.",
+    "sub": "Every image deserves more than one perspective.",
+    "ctaPrimary": "Get Started Free",
+    "ctaSecondary": "How It Works →",
+    "stat1Num": "24h",
+    "stat1Label": "Report turnaround",
+    "stat2Num": "5k+",
+    "stat2Label": "Board-certified radiologists",
+    "stat3Num": "97%",
+    "stat3Label": "Patient satisfaction"
+  },
+  "marquee": {
+    "items": [
+      "CT Scans",
+      "MRI Reads",
+      "X-Rays",
+      "Ultrasound",
+      "PET Scans",
+      "Mammography",
+      "Neuroradiology",
+      "Musculoskeletal",
+      "Interventional"
+    ],
+    "dot": "✦"
+  },
+  "about": {
+    "label": "About SecRads",
+    "title": "The second expert eye <em>your scan</em> deserves.",
+    "p1": "SecRads.com is a specialised platform dedicated solely to providing expert second radiology opinions. We understand that medical decisions often depend heavily on imaging, and sometimes a patient or clinician needs reassurance, clarification, or a fresh expert interpretation of an existing scan.",
+    "p2": "Our panel includes experienced, board-certified, subspecialty radiologists who re-evaluate imaging that has already been reported elsewhere.",
+    "p3": "We do not replace your primary radiology report; instead, we offer a refined, unbiased, and independent perspective that can help guide clearer clinical decisions.",
+    "p4": "At SecRads, our goal is simple — to give your scan the second expert eye it deserves.",
+    "stat1Num": "30+",
+    "stat1Label": "Countries served",
+    "stat2Num": "5k+",
+    "stat2Label": "Radiologist network",
+    "stat3Num": "200k+",
+    "stat3Label": "Reports delivered",
+    "stat4Num": "2018",
+    "stat4Label": "Year founded"
+  },
+  "audience": {
+    "label": "Who we serve",
+    "title": "Built for every corner of <em>radiology care</em>",
+    "sub": "Whether you're a patient seeking answers or a provider needing expert backup — SecRads has a pathway for you.",
+    "cards": [
+      {
+        "icon": "👨‍⚕️",
+        "title": "For Radiologists",
+        "desc": "Join our verified expert network. Expand your reach, set your schedule, and take on meaningful consultation cases globally."
+      },
+      {
+        "icon": "🧑‍🤝‍🧑",
+        "title": "For Patients",
+        "desc": "Not sure about your scan results? Upload your images and receive a detailed second opinion from a board-certified specialist — fast."
+      },
+      {
+        "icon": "🏥",
+        "title": "For Providers",
+        "desc": "Integrate overflow reads and subspecialty consults seamlessly. Reduce backlog and improve diagnostic confidence for your team."
+      },
+      {
+        "icon": "🔬",
+        "title": "For Pharma & Research",
+        "desc": "Access credentialed imaging experts for trial adjudication, endpoint validation, and independent radiology review committees."
+      }
+    ],
+    "arrow": "↗"
+  },
+  "why": {
+    "label": "Why SecRads",
+    "title": "What sets us <em>apart</em>",
+    "sub": "Every feature is designed around one purpose — giving your scan the expert second eye it deserves.",
+    "cards": [
+      {
+        "icon": "🏅",
+        "title": "Second Opinions by Subspecialists",
+        "desc": "Your scans are re-evaluated by radiologists trained in specific fields such as neuroradiology, MSK, abdominal imaging, breast imaging, chest radiology, and more."
+      },
+      {
+        "icon": "⚖️",
+        "title": "Unbiased & Independent Review",
+        "desc": "We do not perform first-read reporting. We only provide second interpretations, ensuring full objectivity and clarity — with no conflict of interest."
+      },
+      {
+        "icon": "🔍",
+        "title": "Confidence in Complex Cases",
+        "desc": "Ideal when the primary diagnosis is unclear, symptoms don't match the first report, multiple clinical opinions differ, or you need reassurance before major treatment or surgery."
+      },
+      {
+        "icon": "⚡",
+        "title": "Rapid Re-Evaluation",
+        "desc": "Detailed second opinions delivered in 24–48 hours. Fast, thorough, and structured so your care team can act with confidence."
+      },
+      {
+        "icon": "📋",
+        "title": "Patient-Friendly Explainers",
+        "desc": "We help you understand what your report means and what questions to ask your doctor — in plain language, not medical jargon."
+      },
+      {
+        "icon": "🔒",
+        "title": "Strict Privacy & Confidentiality",
+        "desc": "Every scan and report is secured with encrypted access. Your data is never shared, sold, or accessed without your explicit consent."
+      },
+      {
+        "icon": "🌍",
+        "title": "Global Access",
+        "desc": "Anyone, anywhere, can request a second opinion — no referral required. Simply upload your scan and we handle the rest."
+      }
+    ]
+  },
+  "how": {
+    "label": "The process",
+    "title": "How SecRads <em>works</em>",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Upload Your Existing Scan & First Report",
+        "desc": "Submit your DICOM files or images along with the original radiology report you received."
+      },
+      {
+        "num": "2",
+        "title": "Share Your Concern",
+        "desc": "Tell us what you want a second opinion on — e.g. \"Is this disc herniation severe?\", \"Is there truly a fracture?\", or \"Do these findings match my symptoms?\""
+      },
+      {
+        "num": "3",
+        "title": "Subspecialist Review",
+        "desc": "Your case is assigned to a radiology expert suited to your clinical question for a thorough, independent re-interpretation."
+      },
+      {
+        "num": "4",
+        "title": "Second Opinion Report Delivered",
+        "desc": "You receive a structured, easy-to-understand second opinion explaining what the images show, agreement or disagreement with the first report, subtle or missed findings, possible differentials, and radiologist recommendations."
+      },
+      {
+        "num": "5",
+        "title": "Optional Clarification Call",
+        "desc": "Ask follow-up questions about the second opinion directly with your assigned radiologist if needed — no gatekeeping, no call centres."
+      }
+    ]
+  },
+  "testimonial": {
+    "quote": "\"SecRads gave me clarity when I had none. My local radiologist's report was inconclusive — within 18 hours, a SecRads neuroradiologist identified a small but critical finding my local team had missed.\"",
+    "avatar": "🩺",
+    "authorName": "Dr. Sarah Okonkwo, MD",
+    "authorRole": "Oncologist, Lagos University Teaching Hospital"
+  },
+  "faq": {
+    "label": "FAQs",
+    "title": "Answers to your <em>questions</em>",
+    "sub": "Everything you need to know about getting started with SecRads.",
+    "items": [
+      {
+        "question": "Is SecRads a replacement for my original radiology report?",
+        "answer": "No. SecRads provides only second opinions, not primary diagnostic reports. We complement your existing report with an independent, subspecialist re-evaluation."
+      },
+      {
+        "question": "Why do people seek second radiology opinions?",
+        "answer": "To confirm findings, resolve discrepancies, understand complex results, or gain confidence before making treatment decisions. A second opinion can be the difference between uncertainty and clarity."
+      },
+      {
+        "question": "Do I need the first report to get a second opinion?",
+        "answer": "Preferably yes, but we can review your scan even if the previous report is unavailable. Having the first report allows our radiologists to specifically address areas of concern or disagreement."
+      },
+      {
+        "question": "Who provides the second opinion?",
+        "answer": "Board-certified radiologists with subspecialty expertise, depending on your scan type. Each case is matched to a radiologist whose training aligns directly with your clinical question."
+      },
+      {
+        "question": "Will my second opinion match the first one?",
+        "answer": "Not necessarily. Sometimes findings agree; sometimes additional details or different interpretations emerge. All differences are clearly explained so you and your doctor can make informed decisions."
+      },
+      {
+        "question": "How is my data protected?",
+        "answer": "Files are encrypted end-to-end, and we follow strict confidentiality protocols. Your imaging data is never shared with or sold to third parties under any circumstances."
+      },
+      {
+        "question": "Is this service for patients or doctors?",
+        "answer": "Both. Patients seeking reassurance and clinicians seeking subspecialty review frequently use our platform. No referral is required — anyone can submit a case directly."
+      },
+      {
+        "question": "Do you advise treatment?",
+        "answer": "We do not provide treatment plans. We interpret images and offer insights, which your treating physician uses to guide management. Our role is to inform, not to prescribe."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Get In Touch",
+    "title": "We'd love to <em>hear</em> from you",
+    "sub": "Have a question, partnership enquiry, or ready to get started? Reach out — our team responds within one business day.",
+    "emailTitle": "Email Us",
+    "emailValue": "hello@secrads.com",
+    "phoneTitle": "Call Us",
+    "phoneValue": "+1 (800) 732-7237",
+    "webTitle": "Website",
+    "webValue": "www.secrads.com",
+    "hoursTitle": "Support Hours",
+    "hoursValue": "24/7 for clinical cases\nMon–Fri 9am–6pm EST for general queries",
+    "form": {
+      "firstNameLabel": "First Name",
+      "firstNamePlaceholder": "Jane",
+      "lastNameLabel": "Last Name",
+      "lastNamePlaceholder": "Smith",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "jane@example.com",
+      "roleLabel": "I am a…",
+      "rolePlaceholder": "Select your role",
+      "roleOptions": ["Patient", "Radiologist", "Referring Physician", "Hospital / Clinic", "Pharma / Research", "Other"],
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us how we can help…",
+      "submit": "Send Message →"
+    }
+  },
+  "cta": {
+    "badge": "Start Today — It's Free",
+    "title": "Radiology that moves at <em>your</em> speed",
+    "sub": "Join thousands of patients and providers already using SecRads.com to get faster, smarter radiology reads.",
+    "btnPrimary": "Get Your First Read",
+    "btnSecondary": "See How It Works"
+  },
+  "footer": {
+    "logoMain": "Sec",
+    "logoAccent": "Rads",
+    "tagline": "Every image deserves more than one perspective.",
+    "platform": "Platform",
+    "support": "Support",
+    "legal": "Legal",
+    "links": {
+      "home": "Home",
+      "about": "About Us",
+      "why": "Why Choose Us",
+      "how": "How It Works",
+      "faqs": "FAQs",
+      "contact": "Contact Us",
+      "forRadiologists": "For Radiologists",
+      "forProviders": "For Providers",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "hipaa": "HIPAA Compliance",
+      "accessibility": "Accessibility"
+    },
+    "copyright": "© 2025 SecRads, Inc. All rights reserved. · SecRads.com",
+    "carbon": "🌿 Carbon-neutral operations"
+  }
+}

@@ -1,0 +1,27 @@
+/**
+ * SecRads — Design tokens and CSS variables
+ */
+
+:root {
+  --cream: #F5F0E8;
+  --dark: #0D1F1A;
+  --green: #1A6B4A;
+  --green-light: #2E9B6E;
+  --gold: #C9A84C;
+  --text-muted: #5A6B65;
+  --white: #ffffff;
+
+  /* Typography */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-serif: 'Fraunces', serif;
+
+  /* Spacing */
+  --section-padding: 7rem 4rem;
+  --section-padding-mobile: 5rem 2rem;
+  --nav-padding: 1.1rem 4rem;
+  --nav-padding-mobile: 1rem 2rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s;
+  --transition-normal: 0.3s;
+}

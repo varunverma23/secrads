@@ -1,0 +1,82 @@
+/**
+ * SecRads — Responsive breakpoints
+ */
+
+@media (max-width: 960px) {
+  nav {
+    padding: var(--nav-padding-mobile);
+  }
+
+  .nav-links,
+  .btn-login {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  #home {
+    padding: 6rem 2rem 4rem;
+  }
+
+  .hero-circle,
+  .hero-circle-inner,
+  .hero-circle-inner2 {
+    display: none;
+  }
+
+  .section {
+    padding: var(--section-padding-mobile);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .audience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .how-steps::before {
+    display: none;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .testimonial-section {
+    padding: 4rem 2rem;
+  }
+
+  .cta-section {
+    padding: 5rem 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

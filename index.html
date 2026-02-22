@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecRads — Smarter Radiology, Connected</title>
+  <meta name="description" content="Expert radiology second opinions. Board-certified subspecialists. Fast, trusted, independent review for patients and providers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,900;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button type="button" class="mobile-close" onclick="toggleMenu()" aria-label="Close menu">✕</button>
+    <a href="#home" onclick="toggleMenu()" data-content="nav.home"></a>
+    <a href="#about" onclick="toggleMenu()" data-content="nav.about"></a>
+    <a href="#why" onclick="toggleMenu()" data-content="nav.why"></a>
+    <a href="#how" onclick="toggleMenu()" data-content="nav.how"></a>
+    <a href="#faq" onclick="toggleMenu()" data-content="nav.faqs"></a>
+    <a href="#contact" onclick="toggleMenu()" data-content="nav.contact"></a>
+    <a href="#" class="btn-login" style="font-family: 'DM Sans', sans-serif; font-size: 1rem;" onclick="toggleMenu()" data-content="nav.login"></a>
+  </div>
+
+  <!-- Main navigation -->
+  <nav role="navigation" aria-label="Main">
+    <a href="#home" class="logo"><span data-content="nav.logoMain"></span><span class="logo-accent" data-content="nav.logoAccent"></span></a>
+    <ul class="nav-links">
+      <li><a href="#home" data-content="nav.home"></a></li>
+      <li><a href="#about" data-content="nav.about"></a></li>
+      <li><a href="#why" data-content="nav.why"></a></li>
+      <li><a href="#how" data-content="nav.how"></a></li>
+      <li><a href="#faq" data-content="nav.faqs"></a></li>
+      <li><a href="#contact" data-content="nav.contact"></a></li>
+    </ul>
+    <a href="#" class="btn-login" data-content="nav.login"></a>
+    <button type="button" class="hamburger" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" aria-label="Hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-circle" aria-hidden="true"></div>
+    <div class="hero-circle-inner" aria-hidden="true"></div>
+    <div class="hero-circle-inner2" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-content="hero.badge"></span>
+      </div>
+
+      <h1 data-content="hero.title" data-html="true"></h1>
+
+      <p class="hero-sub" data-content="hero.sub"></p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-hero btn-hero-primary" data-content="hero.ctaPrimary"></a>
+        <a href="#how" class="btn-hero btn-hero-secondary" data-content="hero.ctaSecondary"></a>
+      </div>
+
+      <div class="hero-stat" role="list">
+        <div class="stat-item" role="listitem">
+          <div class="stat-number" data-content="hero.stat1Num"></div>
+          <div class="stat-label" data-content="hero.stat1Label"></div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-number" data-content="hero.stat2Num"></div>
+          <div class="stat-label" data-content="hero.stat2Label"></div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-number" data-content="hero.stat3Num"></div>
+          <div class="stat-label" data-content="hero.stat3Label"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee (filled from content.json) -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track"></div>
+  </div>
+
+  <!-- About Us -->
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="section-label" data-content="about.label"></div>
+        <h2 class="section-title" id="about-heading" data-content="about.title" data-html="true"></h2>
+        <p data-content="about.p1"></p>
+        <p data-content="about.p2"></p>
+        <p data-content="about.p3"></p>
+        <p data-content="about.p4"></p>
+      </div>
+      <div class="about-right">
+        <div class="about-stat-card">
+          <div class="about-stat-num" data-content="about.stat1Num"></div>
+          <div class="about-stat-label" data-content="about.stat1Label"></div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num" data-content="about.stat2Num"></div>
+          <div class="about-stat-label" data-content="about.stat2Label"></div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num" data-content="about.stat3Num"></div>
+          <div class="about-stat-label" data-content="about.stat3Label"></div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num" data-content="about.stat4Num"></div>
+          <div class="about-stat-label" data-content="about.stat4Label"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section class="section audience-section" aria-labelledby="audience-heading">
+    <div class="section-label" data-content="audience.label"></div>
+    <h2 class="section-title" id="audience-heading" data-content="audience.title" data-html="true"></h2>
+    <p class="section-sub" data-content="audience.sub"></p>
+
+    <div class="audience-grid">
+      <article class="audience-card">
+        <div class="card-icon" aria-hidden="true" data-content="audience.cards.0.icon"></div>
+        <h3 class="card-title" data-content="audience.cards.0.title"></h3>
+        <p class="card-desc" data-content="audience.cards.0.desc"></p>
+        <span class="card-arrow" aria-hidden="true" data-content="audience.arrow"></span>
+      </article>
+      <article class="audience-card">
+        <div class="card-icon" aria-hidden="true" data-content="audience.cards.1.icon"></div>
+        <h3 class="card-title" data-content="audience.cards.1.title"></h3>
+        <p class="card-desc" data-content="audience.cards.1.desc"></p>
+        <span class="card-arrow" aria-hidden="true" data-content="audience.arrow"></span>
+      </article>
+      <article class="audience-card">
+        <div class="card-icon" aria-hidden="true" data-content="audience.cards.2.icon"></div>
+        <h3 class="card-title" data-content="audience.cards.2.title"></h3>
+        <p class="card-desc" data-content="audience.cards.2.desc"></p>
+        <span class="card-arrow" aria-hidden="true" data-content="audience.arrow"></span>
+      </article>
+      <article class="audience-card">
+        <div class="card-icon" aria-hidden="true" data-content="audience.cards.3.icon"></div>
+        <h3 class="card-title" data-content="audience.cards.3.title"></h3>
+        <p class="card-desc" data-content="audience.cards.3.desc"></p>
+        <span class="card-arrow" aria-hidden="true" data-content="audience.arrow"></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" id="why" aria-labelledby="why-heading">
+    <div class="section-label" data-content="why.label"></div>
+    <h2 class="section-title" id="why-heading" data-content="why.title" data-html="true"></h2>
+    <p class="section-sub" data-content="why.sub"></p>
+
+    <div class="why-grid">
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.0.icon"></div>
+        <h3 class="why-title" data-content="why.cards.0.title"></h3>
+        <p class="why-desc" data-content="why.cards.0.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.1.icon"></div>
+        <h3 class="why-title" data-content="why.cards.1.title"></h3>
+        <p class="why-desc" data-content="why.cards.1.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.2.icon"></div>
+        <h3 class="why-title" data-content="why.cards.2.title"></h3>
+        <p class="why-desc" data-content="why.cards.2.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.3.icon"></div>
+        <h3 class="why-title" data-content="why.cards.3.title"></h3>
+        <p class="why-desc" data-content="why.cards.3.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.4.icon"></div>
+        <h3 class="why-title" data-content="why.cards.4.title"></h3>
+        <p class="why-desc" data-content="why.cards.4.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.5.icon"></div>
+        <h3 class="why-title" data-content="why.cards.5.title"></h3>
+        <p class="why-desc" data-content="why.cards.5.desc"></p>
+      </article>
+      <article class="why-card">
+        <div class="why-icon" aria-hidden="true" data-content="why.cards.6.icon"></div>
+        <h3 class="why-title" data-content="why.cards.6.title"></h3>
+        <p class="why-desc" data-content="why.cards.6.desc"></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" id="how" aria-labelledby="how-heading">
+    <div class="section-label how-label" data-content="how.label"></div>
+    <h2 class="section-title how-title" id="how-heading" data-content="how.title" data-html="true"></h2>
+
+    <div class="how-steps how-steps--five">
+      <div class="step">
+        <div class="step-num" aria-hidden="true" data-content="how.steps.0.num"></div>
+        <h3 class="step-title" data-content="how.steps.0.title"></h3>
+        <p class="step-desc" data-content="how.steps.0.desc"></p>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true" data-content="how.steps.1.num"></div>
+        <h3 class="step-title" data-content="how.steps.1.title"></h3>
+        <p class="step-desc" data-content="how.steps.1.desc"></p>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true" data-content="how.steps.2.num"></div>
+        <h3 class="step-title" data-content="how.steps.2.title"></h3>
+        <p class="step-desc" data-content="how.steps.2.desc"></p>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true" data-content="how.steps.3.num"></div>
+        <h3 class="step-title" data-content="how.steps.3.title"></h3>
+        <p class="step-desc" data-content="how.steps.3.desc"></p>
+      </div>
+      <div class="step">
+        <div class="step-num" aria-hidden="true" data-content="how.steps.4.num"></div>
+        <h3 class="step-title" data-content="how.steps.4.title"></h3>
+        <p class="step-desc" data-content="how.steps.4.desc"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="testimonial-section" aria-label="Testimonial">
+    <blockquote class="testimonial-content">
+      <p class="testimonial-text" data-content="testimonial.quote"></p>
+      <footer class="testimonial-author">
+        <span class="author-avatar" aria-hidden="true" data-content="testimonial.avatar"></span>
+        <div class="author-info">
+          <cite class="author-name" data-content="testimonial.authorName"></cite>
+          <span class="author-role" data-content="testimonial.authorRole"></span>
+        </div>
+      </footer>
+    </blockquote>
+  </section>
+
+  <!-- FAQs -->
+  <section class="section" id="faq" aria-labelledby="faq-heading">
+    <div class="section-label" data-content="faq.label"></div>
+    <h2 class="section-title" id="faq-heading" data-content="faq.title" data-html="true"></h2>
+    <p class="section-sub" data-content="faq.sub"></p>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.0.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.0.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.1.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.1.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.2.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.2.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.3.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.3.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.4.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.4.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.5.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.5.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.6.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.6.answer"></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-content="faq.items.7.question"></span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" data-content="faq.items.7.answer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-heading">
+    <div class="section-label" data-content="contact.label"></div>
+    <h2 class="section-title" id="contact-heading" data-content="contact.title" data-html="true"></h2>
+    <p class="section-sub" data-content="contact.sub"></p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">📧</div>
+          <div class="contact-text">
+            <h4 data-content="contact.emailTitle"></h4>
+            <p><a href="mailto:hello@secrads.com" data-content="contact.emailValue"></a></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div class="contact-text">
+            <h4 data-content="contact.phoneTitle"></h4>
+            <p data-content="contact.phoneValue"></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">🌐</div>
+          <div class="contact-text">
+            <h4 data-content="contact.webTitle"></h4>
+            <p data-content="contact.webValue"></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">🕐</div>
+          <div class="contact-text">
+            <h4 data-content="contact.hoursTitle"></h4>
+            <p data-content="contact.hoursValue"></p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" action="#" method="post" aria-label="Contact form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name" data-content="contact.form.firstNameLabel"></label>
+            <input id="first-name" type="text" name="firstName" autocomplete="given-name" data-placeholder="contact.form.firstNamePlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="last-name" data-content="contact.form.lastNameLabel"></label>
+            <input id="last-name" type="text" name="lastName" autocomplete="family-name" data-placeholder="contact.form.lastNamePlaceholder" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email" data-content="contact.form.emailLabel"></label>
+          <input id="email" type="email" name="email" autocomplete="email" required data-placeholder="contact.form.emailPlaceholder" />
+        </div>
+        <div class="form-group">
+          <label for="role" data-content="contact.form.roleLabel"></label>
+          <select id="role" name="role" aria-label="Your role"></select>
+        </div>
+        <div class="form-group">
+          <label for="message" data-content="contact.form.messageLabel"></label>
+          <textarea id="message" name="message" rows="5" data-placeholder="contact.form.messagePlaceholder"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" data-content="contact.form.submit"></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" aria-label="Call to action">
+    <span class="cta-badge" data-content="cta.badge"></span>
+    <h2 class="cta-title" data-content="cta.title" data-html="true"></h2>
+    <p class="cta-sub" data-content="cta.sub"></p>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-hero btn-hero-primary" data-content="cta.btnPrimary"></a>
+      <a href="#how" class="btn-hero btn-hero-secondary" data-content="cta.btnSecondary"></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><span data-content="footer.logoMain"></span><span class="logo-accent" data-content="footer.logoAccent"></span></div>
+        <p class="footer-tagline" data-content="footer.tagline"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-content="footer.platform"></h4>
+        <ul>
+          <li><a href="#home" data-content="footer.links.home"></a></li>
+          <li><a href="#about" data-content="footer.links.about"></a></li>
+          <li><a href="#why" data-content="footer.links.why"></a></li>
+          <li><a href="#how" data-content="footer.links.how"></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-content="footer.support"></h4>
+        <ul>
+          <li><a href="#faq" data-content="footer.links.faqs"></a></li>
+          <li><a href="#contact" data-content="footer.links.contact"></a></li>
+          <li><a href="#" data-content="footer.links.forRadiologists"></a></li>
+          <li><a href="#" data-content="footer.links.forProviders"></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-content="footer.legal"></h4>
+        <ul>
+          <li><a href="#" data-content="footer.links.terms"></a></li>
+          <li><a href="#" data-content="footer.links.privacy"></a></li>
+          <li><a href="#" data-content="footer.links.hipaa"></a></li>
+          <li><a href="#" data-content="footer.links.accessibility"></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-content="footer.copyright"></span>
+      <span data-content="footer.carbon"></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
